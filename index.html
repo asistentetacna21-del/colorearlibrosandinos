@@ -46,7 +46,9 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;h
 header.top .btn{font-size:1rem;padding:10px 20px;box-shadow:0 3px 0 var(--ink)}
 
 /* hero */
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+.hero{padding-top:28px}
+.hero .cover{max-width:380px;justify-self:center}
 .hero h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:800;text-shadow:3px 3px 0 var(--gold)}
 .hero h1 span{display:block;color:var(--red);font-size:.62em;text-shadow:2px 2px 0 var(--gold)}
 .lead{font-size:1.2rem;color:var(--muted);max-width:34ch}
@@ -123,7 +125,7 @@ footer p{margin:.2rem 0}
 <section class="hero">
   <div class="wrap">
     <div>
-      <ul class="chips"><li>4 cuentos</li><li>32 páginas</li><li>Imprimible</li><li>Lectura del cuento en español o inglés</li><li>QR con banda musical del cuento en español</li></ul>
+      
       <h1>Cuentos andinos <span>para colorear</span></h1>
       <p class="lead">Cuatro historietas del Perú para leer, colorear y escuchar con códigos QR. Audio en español, audio en inglés y la canción de cada cuento.</p>
       <a class="btn" href="https://pay.hotmart.com/K108913715F" data-buy>Quiero el libro</a>
